@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morya roadmap</title>
+<meta name="description" content="Where Morya starts, what comes next and what is planned for later.">
+<meta name="theme-color" content="#eef0ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morya">
+<meta property="og:title" content="Morya roadmap">
+<meta property="og:description" content="Where Morya starts, what comes next and what is planned for later.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffb627'/%3E%3Cg transform='translate(4.2 3.6) scale(.79)'%3E%3Cg fill='none' stroke='%23101512' stroke-linecap='round'%3E%3Cpath d='M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10' stroke-width='4.6'/%3E%3Cpath d='M6.5 29.5v2.5M17.5 29.5v2.5' stroke-width='7.4'/%3E%3Ccircle cx='30' cy='29.5' r='5.2' stroke-width='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"></div><script src="wipe.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10" stroke-width="4"/><path d="M6.5 29.5v2.5M17.5 29.5v2.5" stroke-width="7"/><circle cx="30" cy="29.5" r="5.2" stroke-width="3.4"/></g><circle cx="30" cy="29.5" r="1.7" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main" id="menu">
+    <a href="/how-it-works">How it works</a>
+    <a href="/features">Features</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/doctors">For doctors</a>
+    <a href="/about">About</a>
+    <a href="/help">Help</a>
+  </nav>
+  <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="hero-copy wrap"><h1 class="split">One clinic first.<br>Then the world.</h1><p class="lead">Each stage opens only when the one before it works safely.</p></div>
+  <div class="mosaic" data-map="roadmap" aria-hidden="true"></div>
+</section>
+<section class="roadmap wrap">
+  <h2 class="sr">Four stages</h2>
+  <ol class="fan">
+    <li style="--c:var(--marigold)"><header><b>01</b><span class="hand">First</span></header><h3>Free pilot</h3><ul class="ticks"><li>Profiles, connections and consent</li><li>Timeline, AI summaries, emergency card</li><li>Signed prescriptions, pharmacy QR, medicine alarms</li></ul></li>
+    <li style="--c:var(--coral)"><header><b>02</b><span class="hand">Next</span></header><h3>Paid plans begin</h3><ul class="ticks"><li>Emergency alert, once field tested</li><li>Family circle and diet charts</li><li>Messages, booking and team tools</li></ul></li>
+    <li style="--c:var(--green)"><header><b>03</b><span class="hand">Then</span></header><h3>More countries</h3><ul class="ticks"><li>Local languages</li><li>Travel health summary</li><li>Hospital and lab links</li></ul></li>
+    <li style="--c:var(--sky)"><header><b>04</b><span class="hand">Later</span></header><h3>Going further</h3><ul class="ticks"><li>Video visits</li><li>Voice dictation</li><li>Wearables and insurance claims</li></ul></li>
+  </ol>
+</section>
+
+<section class="sect wrap last"><div class="split-row">
+  <div class="panel rise" style="--c:var(--leaf)"><h2>How the pilot ends</h2><p>One clinic and one pharmacy complete the full journey, and the security and doctor reviews pass.</p></div>
+  <div class="panel rise" style="--n:1;--c:#fff"><h2>How a country opens</h2><p>Only when its health, privacy, pharmacy and emergency rules are met.</p></div>
+</div></section>
+</main>
+
+<footer class="end">
+  <div class="bloom b1" aria-hidden="true"></div><div class="bloom b2" aria-hidden="true"></div>
+  <div class="end-card">
+    <h2>Your records.<br>Your yes.</h2>
+    <p class="hand">Be there when the pilot opens</p>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  </div>
+  <div class="end-foot">
+    <nav class="sitemap" aria-label="Footer">
+      <div><h3>Product</h3><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/emergency">Emergency alert</a><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap</a></div>
+      <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a><a href="/join">Join the pilot</a></div>
+      <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </nav>
+    <div class="small-print">
+      <p>Morya is not an emergency service and doesn’t replace a doctor. In an emergency, call your local number.</p>
+      <p>© 2026 Morya</p>
+    </div>
+  </div>
+  <p class="giant" id="giant" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>Y</span><span>A</span></p>
+</footer>
+
+<script src="site.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

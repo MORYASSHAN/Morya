@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morya pricing</title>
+<meta name="description" content="Free, Plus and Premium plans for people and doctors. Safety features are free on every plan.">
+<meta name="theme-color" content="#eef0ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morya">
+<meta property="og:title" content="Morya pricing">
+<meta property="og:description" content="Free, Plus and Premium plans for people and doctors. Safety features are free on every plan.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffb627'/%3E%3Cg transform='translate(4.2 3.6) scale(.79)'%3E%3Cg fill='none' stroke='%23101512' stroke-linecap='round'%3E%3Cpath d='M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10' stroke-width='4.6'/%3E%3Cpath d='M6.5 29.5v2.5M17.5 29.5v2.5' stroke-width='7.4'/%3E%3Ccircle cx='30' cy='29.5' r='5.2' stroke-width='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"></div><script src="wipe.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10" stroke-width="4"/><path d="M6.5 29.5v2.5M17.5 29.5v2.5" stroke-width="7"/><circle cx="30" cy="29.5" r="5.2" stroke-width="3.4"/></g><circle cx="30" cy="29.5" r="1.7" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main" id="menu">
+    <a href="/how-it-works">How it works</a>
+    <a href="/features">Features</a>
+    <a href="/pricing" aria-current="page">Pricing</a>
+    <a href="/doctors">For doctors</a>
+    <a href="/about">About</a>
+    <a href="/help">Help</a>
+  </nav>
+  <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="hero-copy wrap"><h1 class="split">The basics are free.<br>For everyone.</h1><p class="lead">One price in every country. Safety features are never a paid extra.</p></div>
+  <div class="mosaic" data-map="pricing" aria-hidden="true"></div>
+</section>
+<section class="pricing flush">
+  <div class="wrap">
+    <h2 class="sr">Plans</h2>
+    <div class="switches">
+      <div class="seg" role="group" aria-label="Who the plan is for"><button data-aud="people" aria-pressed="true">People</button><button data-aud="doctors" aria-pressed="false">Doctors</button></div>
+      <div class="period"><span id="lblM">Monthly</span><button class="toggle" id="yearly" role="switch" aria-checked="false" aria-label="Pay yearly"><i></i></button><span>Yearly</span><span class="hand save">2 months free</span></div>
+    </div>
+    <div class="plans" id="plans" aria-live="polite"></div>
+    <a class="trial" href="/join"><span>Try any paid plan free for 30 days</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <p class="fine">One price in every country, in US dollars. Local tax is added. The emergency alert, medicine alarms, allergy warnings and sharing controls are free on every plan. Paid plans start after the pilot, and prices may change before then.</p>
+  </div>
+</section>
+
+<section class="faq wrap"><div><h2>Before you pay for anything.</h2></div>
+  <div class="qs">
+    <details open><summary>When do paid plans start?</summary><p>After the free pilot. Prices are proposals and may change before then.</p></details>
+    <details><summary>What happens if I stop paying?</summary><p>Your account moves to Free at the end of the paid period, and no records are deleted.</p></details>
+    <details><summary>Can I get a refund?</summary><p>The plan is a full refund within 30 days of your first payment.</p></details>
+    <details><summary>How do I cancel?</summary><p>In the app, in three taps or fewer.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="bloom b1" aria-hidden="true"></div><div class="bloom b2" aria-hidden="true"></div>
+  <div class="end-card">
+    <h2>Your records.<br>Your yes.</h2>
+    <p class="hand">Be there when the pilot opens</p>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  </div>
+  <div class="end-foot">
+    <nav class="sitemap" aria-label="Footer">
+      <div><h3>Product</h3><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/emergency">Emergency alert</a><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap</a></div>
+      <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a><a href="/join">Join the pilot</a></div>
+      <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </nav>
+    <div class="small-print">
+      <p>Morya is not an emergency service and doesn’t replace a doctor. In an emergency, call your local number.</p>
+      <p>© 2026 Morya</p>
+    </div>
+  </div>
+  <p class="giant" id="giant" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>Y</span><span>A</span></p>
+</footer>
+
+<script src="site.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

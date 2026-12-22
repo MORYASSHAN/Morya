@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morya emergency alert</title>
+<meta name="description" content="Hold one button for three seconds to alert up to five people you trust, with your location. Free on every plan.">
+<meta name="theme-color" content="#eef0ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morya">
+<meta property="og:title" content="Morya emergency alert">
+<meta property="og:description" content="Hold one button for three seconds to alert up to five people you trust, with your location. Free on every plan.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffb627'/%3E%3Cg transform='translate(4.2 3.6) scale(.79)'%3E%3Cg fill='none' stroke='%23101512' stroke-linecap='round'%3E%3Cpath d='M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10' stroke-width='4.6'/%3E%3Cpath d='M6.5 29.5v2.5M17.5 29.5v2.5' stroke-width='7.4'/%3E%3Ccircle cx='30' cy='29.5' r='5.2' stroke-width='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"></div><script src="wipe.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10" stroke-width="4"/><path d="M6.5 29.5v2.5M17.5 29.5v2.5" stroke-width="7"/><circle cx="30" cy="29.5" r="5.2" stroke-width="3.4"/></g><circle cx="30" cy="29.5" r="1.7" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main" id="menu">
+    <a href="/how-it-works">How it works</a>
+    <a href="/features">Features</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/doctors">For doctors</a>
+    <a href="/about">About</a>
+    <a href="/help">Help</a>
+  </nav>
+  <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="sos sos-top">
+  <div class="problem-frame">
+    <div class="sos-copy">
+      <h1 class="split">Hold for three seconds. Your people know.</h1>
+      <p>The call button for your local emergency number always comes first. Up to five contacts then get an alert, an SMS and your location.</p>
+      <p class="sos-small">Free on every plan. Morya never says help is coming unless a contact taps “I’m responding”. It does not call an ambulance for you.</p>
+    </div>
+    <div class="sos-stage" id="sos">
+      <div class="flower" id="flower" aria-hidden="true"></div>
+      <button class="hold" id="hold" aria-describedby="sosNote"><span id="holdText">Hold</span></button>
+      <div class="ui sos-ui" id="sosUi" hidden>
+        <div class="call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l1.500 5-2.500 1.500a12 12 0 0 0 5.500 5.500L16 12.500l5 1.500v4a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><span><strong>Call emergency services</strong><small>Local number, always first</small></span></div>
+        <div class="count" id="count"><b id="countNum">10</b><span>seconds until your contacts are alerted</span></div>
+        <ul id="contacts"></ul>
+        <button class="safe" id="safe">Cancel</button>
+      </div>
+      <p class="sos-note" id="sosNote" role="status">Try it. This is a demo and sends nothing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap last"><h2 class="title start split">What happens,<br>second by second</h2>
+  <ol class="promises"><li class="rise" style="--c:var(--coral)"><h3>Hold for three seconds</h3><p>Long enough that a pocket or a bag won’t set it off by accident.</p></li><li class="rise" style="--c:var(--marigold)"><h3>Call, or cancel</h3><p>Your local emergency number shows at once. You have 10 seconds to stop the alert.</p></li><li class="rise" style="--c:var(--sky)"><h3>Your contacts are told</h3><p>Up to five people get an alert, an SMS and your location. SMS works without internet.</p></li><li class="rise" style="--c:var(--leaf)"><h3>You see who responds</h3><p>Sent, delivered, seen, then “I’m responding”. Morya never guesses.</p></li><li class="rise" style="--c:var(--green)"><h3>Say you’re safe</h3><p>Everyone is told, and location sharing stops. Locations are deleted after 30 days.</p></li></ol>
+  <p class="sub">The alert is planned for the second release, once it has been field tested. A practice mode will let you try it with your contacts first.</p>
+</section>
+</main>
+
+<footer class="end">
+  <div class="bloom b1" aria-hidden="true"></div><div class="bloom b2" aria-hidden="true"></div>
+  <div class="end-card">
+    <h2>Your records.<br>Your yes.</h2>
+    <p class="hand">Be there when the pilot opens</p>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  </div>
+  <div class="end-foot">
+    <nav class="sitemap" aria-label="Footer">
+      <div><h3>Product</h3><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/emergency">Emergency alert</a><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap</a></div>
+      <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a><a href="/join">Join the pilot</a></div>
+      <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </nav>
+    <div class="small-print">
+      <p>Morya is not an emergency service and doesn’t replace a doctor. In an emergency, call your local number.</p>
+      <p>© 2026 Morya</p>
+    </div>
+  </div>
+  <p class="giant" id="giant" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>Y</span><span>A</span></p>
+</footer>
+
+<script src="site.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

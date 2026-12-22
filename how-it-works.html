@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Morya works</title>
+<meta name="description" content="Follow one visit in six steps, from finding a verified doctor to collecting medicine and following up.">
+<meta name="theme-color" content="#eef0ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morya">
+<meta property="og:title" content="How Morya works">
+<meta property="og:description" content="Follow one visit in six steps, from finding a verified doctor to collecting medicine and following up.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffb627'/%3E%3Cg transform='translate(4.2 3.6) scale(.79)'%3E%3Cg fill='none' stroke='%23101512' stroke-linecap='round'%3E%3Cpath d='M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10' stroke-width='4.6'/%3E%3Cpath d='M6.5 29.5v2.5M17.5 29.5v2.5' stroke-width='7.4'/%3E%3Ccircle cx='30' cy='29.5' r='5.2' stroke-width='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"></div><script src="wipe.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10" stroke-width="4"/><path d="M6.5 29.5v2.5M17.5 29.5v2.5" stroke-width="7"/><circle cx="30" cy="29.5" r="5.2" stroke-width="3.4"/></g><circle cx="30" cy="29.5" r="1.7" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main" id="menu">
+    <a href="/how-it-works" aria-current="page">How it works</a>
+    <a href="/features">Features</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/doctors">For doctors</a>
+    <a href="/about">About</a>
+    <a href="/help">Help</a>
+  </nav>
+  <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="hero-copy wrap"><h1 class="split">One visit, from<br>start to finish</h1><p class="lead">Follow Asha from finding her doctor to taking her medicine, in six steps.</p></div>
+  <div class="mosaic" data-map="how" aria-hidden="true"></div>
+</section>
+<section class="visit wrap">
+  <h2 class="sr">The six steps</h2>
+  <ol class="stack">
+    <li class="card" style="--i:0;--c:var(--marigold)">
+      <div class="card-copy"><p class="hand">1/6</p><h3>Connect with a verified doctor</h3>
+        <p>Asha finds her doctor and sends a request. The doctor accepts.</p>
+        <ul class="ticks"><li>Doctors are checked against their registration</li><li>Patients can’t be searched for</li><li>Doctors can’t pay to rank higher</li></ul></div>
+      <div class="card-art"><div class="ui">
+        <p class="ui-h">Connection</p>
+        <div class="row"><b class="av" style="--a:var(--sky)">DR</b><span><strong>Dr. Rao</strong><small>General physician</small></span><mark class="ok">Verified</mark></div>
+        <div class="row"><b class="av" style="--a:var(--coral)">A</b><span><strong>Asha</strong><small>Sent a request</small></span><mark>Accepted</mark></div>
+        <p class="note">Connected. No records are open yet.</p>
+      </div></div>
+    </li>
+
+    <li class="card" style="--i:1;--c:var(--sky)">
+      <div class="card-copy"><p class="hand">2/6</p><h3>Share only what’s needed</h3>
+        <p>Asha lets the doctor see two reports for seven days.</p>
+        <ul class="ticks"><li>Pick the record, the person and the time</li><li>Withdraw access whenever you like</li><li>See who opened your records</li></ul></div>
+      <div class="card-art"><div class="ui">
+        <p class="ui-h">Share with Dr. Rao</p>
+        <div class="row"><i class="box on"></i><span><strong>Blood test</strong><small>3 December</small></span></div>
+        <div class="row"><i class="box on"></i><span><strong>Clinic note</strong><small>12 March</small></span></div>
+        <div class="row dim"><i class="box"></i><span><strong>Vaccinations</strong><small>Stays private</small></span></div>
+        <p class="chips"><span>One visit</span><span class="on">7 days</span><span>30 days</span><span>Until stopped</span></p>
+      </div></div>
+    </li>
+
+    <li class="card" style="--i:2;--c:var(--green)">
+      <div class="card-copy"><p class="hand">3/6</p><h3>Understand it in a minute</h3>
+        <p>The doctor reads a one-page AI summary, then opens the original reports to check it.</p>
+        <ul class="ticks"><li>You get plain words, doctors get clinical detail</li><li>Every point links to its source record</li><li>The AI never diagnoses or prescribes</li></ul></div>
+      <div class="card-art"><div class="ui">
+        <p class="ui-h">Summary <mark>AI-generated example</mark></p>
+        <dl><dt>Allergy</dt><dd>Penicillin, rash <a>Clinic note, 12 Mar</a></dd>
+        <dt>Recent result</dt><dd>Haemoglobin 11.2 g/dL, marked low by the lab <a>Blood test, 3 Dec</a><span class="gauge"><i></i><b></b><small>12.0</small><small>15.0</small></span></dd>
+        <dt>Not found in available records</dt><dd>Surgical history</dd></dl>
+      </div></div>
+    </li>
+
+    <li class="card" style="--i:3;--c:var(--coral)">
+      <div class="card-copy"><p class="hand">4/6</p><h3>Signed, so nothing changes silently</h3>
+        <p>The doctor signs a note and a prescription. Both appear in Asha’s timeline.</p>
+        <ul class="ticks"><li>A digital signature locks the record</li><li>Corrections create a new version</li><li>The old version is always kept</li></ul></div>
+      <div class="card-art"><div class="ui">
+        <p class="ui-h">Prescription <mark class="ok">Signed</mark></p>
+        <i class="line" style="width:82%"></i><i class="line" style="width:64%"></i><i class="line" style="width:73%"></i>
+        <svg class="sign" viewBox="0 0 220 60" aria-hidden="true"><path pathLength="1" d="M6 44C22 8 34 6 32 28s-14 24-8 8 24-26 26-10-6 16 4 10 10-18 18-12-2 16 8 12 14-26 22-24-10 28 2 26 16-14 26-12 14 8 30 2 34-10 54-8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        <p class="bar"><span>Dr. Rao</span><strong>Version 1, locked</strong></p>
+      </div></div>
+    </li>
+
+    <li class="card" style="--i:4;--c:var(--leaf)">
+      <div class="card-copy"><p class="hand">5/6</p><h3>Collect with one code</h3>
+        <p>Asha shows a QR code at the pharmacy. The pharmacist sees that prescription and nothing else.</p>
+        <ul class="ticks"><li>Works once, for 10 minutes</li><li>Holds no name and no medicine</li><li>Only verified pharmacists can open it</li></ul></div>
+      <div class="card-art"><div class="ui center">
+        <p class="ui-h">Show at the pharmacy</p>
+        <div class="qr" id="qr" aria-hidden="true"></div>
+        <p class="note">Opens 1 prescription. Expires in <b id="qrTime">10:00</b></p>
+      </div></div>
+    </li>
+
+    <li class="card" style="--i:5;--c:var(--marigold)">
+      <div class="card-copy"><p class="hand">6/6</p><h3>Follow up without trying to remember</h3>
+        <p>Her medicines and next visit become todos on her home screen.</p>
+        <ul class="ticks"><li>See what to do now, today and later</li><li>Medical todos come only from real records</li><li>Ticking one off never changes a prescription</li></ul></div>
+      <div class="card-art"><div class="ui">
+        <p class="ui-h">Asha’s todos</p>
+        <div class="row"><i class="box on"></i><span><strong>Morning medicine</strong><small>From signed prescription</small></span><mark>Now</mark></div>
+        <div class="row"><i class="box"></i><span><strong>Evening medicine</strong><small>From signed prescription</small></span><mark>Today</mark></div>
+        <div class="row"><i class="box"></i><span><strong>Visit Dr. Rao</strong><small>From care plan</small></span><mark>Later</mark></div>
+      </div></div>
+    </li>
+  </ol>
+</section>
+
+<section class="folders wrap">
+  <div class="folder-copy">
+    <h2>Stop carrying the file around</h2>
+    <p>Reports, prescriptions, visits and vaccinations line up by date, ready for the next appointment.</p>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  </div>
+  <div class="folder-art" id="folders" aria-hidden="true"></div>
+</section>
+<div class="last"></div>
+</main>
+
+<footer class="end">
+  <div class="bloom b1" aria-hidden="true"></div><div class="bloom b2" aria-hidden="true"></div>
+  <div class="end-card">
+    <h2>Your records.<br>Your yes.</h2>
+    <p class="hand">Be there when the pilot opens</p>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  </div>
+  <div class="end-foot">
+    <nav class="sitemap" aria-label="Footer">
+      <div><h3>Product</h3><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/emergency">Emergency alert</a><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap</a></div>
+      <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a><a href="/join">Join the pilot</a></div>
+      <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </nav>
+    <div class="small-print">
+      <p>Morya is not an emergency service and doesn’t replace a doctor. In an emergency, call your local number.</p>
+      <p>© 2026 Morya</p>
+    </div>
+  </div>
+  <p class="giant" id="giant" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>Y</span><span>A</span></p>
+</footer>
+
+<script src="site.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morya features</title>
+<meta name="description" content="Medicine alarms, diet charts, family care, a health timeline, AI summaries and tools for doctors.">
+<meta name="theme-color" content="#eef0ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morya">
+<meta property="og:title" content="Morya features">
+<meta property="og:description" content="Medicine alarms, diet charts, family care, a health timeline, AI summaries and tools for doctors.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffb627'/%3E%3Cg transform='translate(4.2 3.6) scale(.79)'%3E%3Cg fill='none' stroke='%23101512' stroke-linecap='round'%3E%3Cpath d='M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10' stroke-width='4.6'/%3E%3Cpath d='M6.5 29.5v2.5M17.5 29.5v2.5' stroke-width='7.4'/%3E%3Ccircle cx='30' cy='29.5' r='5.2' stroke-width='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"></div><script src="wipe.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10" stroke-width="4"/><path d="M6.5 29.5v2.5M17.5 29.5v2.5" stroke-width="7"/><circle cx="30" cy="29.5" r="5.2" stroke-width="3.4"/></g><circle cx="30" cy="29.5" r="1.7" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main" id="menu">
+    <a href="/how-it-works">How it works</a>
+    <a href="/features" aria-current="page">Features</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/doctors">For doctors</a>
+    <a href="/about">About</a>
+    <a href="/help">Help</a>
+  </nav>
+  <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="hero-copy wrap"><h1 class="split">Care for the days<br>in between</h1><p class="lead">Alarms, meals and family, next to the history that explains them.</p></div>
+  <div class="mosaic" data-map="features" aria-hidden="true"></div>
+</section>
+<section class="daily sect wrap">
+  <h2 class="title split">Try the screens.<br>They work.</h2>
+  <div class="bento">
+
+    <article class="cell c-day" style="--c:var(--marigold)">
+      <div class="cell-copy"><h3>Live alarms</h3><p>Medicines, meals and visits on one schedule. They ring even without internet.</p></div>
+      <div class="ui day" id="day">
+        <p class="ui-h">Today <small id="dayNote">Tuesday 22 December</small></p>
+        <ol id="dayList"></ol>
+      </div>
+    </article>
+
+    <article class="cell c-meal" style="--c:var(--leaf)">
+      <div class="cell-copy"><h3>Diet chart maker</h3><p>Seven days that fit your food, budget and culture. Your allergies are always left out.</p></div>
+      <div class="ui">
+        <p class="ui-h">Tuesday’s meals <mark class="no">Peanut removed</mark></p>
+        <ul class="meals" id="meals"></ul>
+      </div>
+    </article>
+
+    <article class="cell c-fam" style="--c:var(--sky)">
+      <div class="cell-copy">
+        <h3>Family circle</h3><p>Let someone close watch over you. You choose the level, and can lower it quietly at any time.</p>
+        <div class="levels" id="levels" role="group" aria-label="Access level"><i></i>
+          <button aria-pressed="false">Emergency only</button><button aria-pressed="false">Helper</button><button aria-pressed="true">Watcher</button><button aria-pressed="false">Close carer</button></div>
+        <p class="hand" id="levelFor"></p>
+      </div>
+      <div class="ui">
+        <p class="ui-h">What Meera sees <small>Last looked 16:32</small></p>
+        <ul class="sees" id="sees" aria-live="polite"></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="features" id="features"><div class="pin"><div class="track">
+  <div class="track-h"><h2 class="title start split">The rest is just<br>as carefully made.</h2></div>
+
+  <div class="group">
+    <div class="group-h"><span class="tag">Keep</span><h3>Your history, <br>always with you</h3></div>
+    <div class="tiles">
+      <article style="--c:var(--marigold)"><h4>Health timeline</h4><p>Every visit, report, prescription and vaccination in date order.</p><svg viewBox="0 0 120 60"><path d="M0 30h120" stroke="currentColor" stroke-width="6"/><circle cx="16" cy="30" r="14"/><circle cx="60" cy="30" r="22"/><circle cx="106" cy="30" r="14"/></svg></article>
+      <article style="--c:var(--sky)"><h4>Medicine tracker</h4><p>What was prescribed, what was supplied and what you took.</p><svg viewBox="0 0 120 60"><rect width="120" height="14" rx="7"/><rect y="23" width="84" height="14" rx="7"/><rect y="46" width="52" height="14" rx="7"/></svg></article>
+      <article style="--c:var(--coral)"><h4>Emergency card</h4><p>Allergies and a contact on your phone, even without internet.</p><svg viewBox="0 0 120 60"><path d="M20 0h20v20h20v20H40v20H20V40H0V20h20z"/><path d="M74 0h20v20h20v20H94v20H74V40H64V20h10z" opacity=".25"/></svg></article>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-h"><span class="tag">Understand</span><h3>Results that <br>make sense</h3></div>
+    <div class="tiles">
+      <article style="--c:var(--coral)"><h4>AI summaries</h4><p>Simple words for people, a short clinical history for doctors.</p><svg viewBox="0 0 120 60"><path d="M30 0c0 20 10 30 30 30-20 0-30 10-30 30 0-20-10-30-30-30 20 0 30-10 30-30zM90 0c0 20 10 30 30 30-20 0-30 10-30 30 0-20-10-30-30-30 20 0 30-10 30-30z"/></svg></article>
+      <article style="--c:var(--sky)"><h4>Result charts</h4><p>The same test over time, with each lab’s own range.</p><em>Plus</em><svg viewBox="0 0 120 60"><path d="M0 40h18v20H0zM25 28h18v32H25zM50 34h18v26H50zM75 14h18v46H75zM100 0h18v60h-18z"/></svg></article>
+      <article style="--c:var(--green)"><h4>Visit sheet</h4><p>One page of results, medicines and questions to take along.</p><em>Plus</em><svg viewBox="0 0 120 60"><path fill-rule="evenodd" d="M0 0h56l20 20v40H0zm12 24v7h40v-7zm0 15v7h28v-7z"/></svg></article>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="group-h"><span class="tag">For doctors</span><h3>Less admin, <br>more care</h3></div>
+    <div class="tiles">
+      <article style="--c:var(--leaf)"><h4>Signed notes</h4><p>Write, sign and lock notes and prescriptions in one place.</p><svg viewBox="0 0 120 60"><path d="M0 44 44 0l16 16-44 44H0z"/><path d="M70 50h50v10H70z"/></svg></article>
+      <article style="--c:var(--marigold)"><h4>Booking</h4><p>Patients book from your profile. You set the times and rules.</p><em>Plus</em><svg viewBox="0 0 120 60"><path d="M0 0h32v26H0zM38 0h32v26H38zM76 0h32v26H76zM0 32h32v26H0zM76 32h32v26H76z"/><circle cx="54" cy="45" r="13"/></svg></article>
+      <article style="--c:var(--coral)"><h4>Care plans</h4><p>Tasks, meals and review dates that become the patient’s alarms.</p><svg viewBox="0 0 120 60"><circle cx="24" cy="30" r="24"/><path d="M54 24h32V8l34 22-34 22V36H54z"/></svg></article>
+    </div>
+  </div>
+</div><div class="track-bar" aria-hidden="true"><i id="trackBar"></i></div></div></section>
+
+<section class="sect wrap last"><div class="split-row">
+  <div class="panel rise" style="--c:var(--coral)"><h2>And if something goes wrong</h2><p>Hold one button for three seconds to alert the people you trust.</p><a class="btn" href="/emergency"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>See the emergency alert</span></a></div>
+  <div class="panel rise" style="--n:1;--c:#fff"><h2>What does it cost?</h2><p>The basics are free for everyone. Compare the plans for people and doctors.</p><a class="btn" href="/pricing"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>See pricing</span></a></div>
+</div></section>
+</main>
+
+<footer class="end">
+  <div class="bloom b1" aria-hidden="true"></div><div class="bloom b2" aria-hidden="true"></div>
+  <div class="end-card">
+    <h2>Your records.<br>Your yes.</h2>
+    <p class="hand">Be there when the pilot opens</p>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  </div>
+  <div class="end-foot">
+    <nav class="sitemap" aria-label="Footer">
+      <div><h3>Product</h3><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/emergency">Emergency alert</a><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap</a></div>
+      <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a><a href="/join">Join the pilot</a></div>
+      <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </nav>
+    <div class="small-print">
+      <p>Morya is not an emergency service and doesn’t replace a doctor. In an emergency, call your local number.</p>
+      <p>© 2026 Morya</p>
+    </div>
+  </div>
+  <p class="giant" id="giant" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>Y</span><span>A</span></p>
+</footer>
+
+<script src="site.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

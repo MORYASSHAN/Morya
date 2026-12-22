@@ -11,7 +11,7 @@
 <meta property="og:title" content="Help with Morya">
 <meta property="og:description" content="Answers about records, sharing, medicine alarms, the emergency alert and plans.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23ffb627'/%3E%3Cpath d='M8 30V17a6 6 0 0 1 12 0v13M20 17a6 6 0 0 1 12 0v13' fill='none' stroke='%23101512' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23ffb627'/%3E%3Cg transform='translate(4.2 3.6) scale(.79)'%3E%3Cg fill='none' stroke='%23101512' stroke-linecap='round'%3E%3Cpath d='M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10' stroke-width='4.6'/%3E%3Cpath d='M6.5 29.5v2.5M17.5 29.5v2.5' stroke-width='7.4'/%3E%3Ccircle cx='30' cy='29.5' r='5.2' stroke-width='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,20 +24,21 @@
 
 <!-- Reusable symbols -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 40 40"><path d="M8 31V17a6 6 0 0 1 12 0v14M20 17a6 6 0 0 1 12 0v14" fill="none" stroke="currentColor" stroke-width="5.5"/></symbol>
+  <symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.5 29V14a5.5 5.5 0 0 1 11 0v15M17.5 14a6.25 6.25 0 0 1 12.5 0v10" stroke-width="4"/><path d="M6.5 29.5v2.5M17.5 29.5v2.5" stroke-width="7"/><circle cx="30" cy="29.5" r="5.2" stroke-width="3.4"/></g><circle cx="30" cy="29.5" r="1.7" fill="currentColor"/></symbol>
   <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
   <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
   <nav aria-label="Main" id="menu">
-    <a href="/#visit">How it works</a>
-    <a href="/#pricing">Pricing</a>
+    <a href="/how-it-works">How it works</a>
+    <a href="/features">Features</a>
+    <a href="/pricing">Pricing</a>
     <a href="/doctors">For doctors</a>
     <a href="/about">About</a>
     <a href="/help" aria-current="page">Help</a>
   </nav>
-  <a class="btn" href="#join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 
@@ -50,33 +51,22 @@
 <section class="sect wrap last">
   <div class="find"><label class="sr" for="helpSearch">Search help</label><input id="helpSearch" type="search" placeholder="Try “pharmacy” or “location”" autocomplete="off"></div>
   <p id="helpNone" role="status" hidden>Nothing matches that. Try another word, or <a href="/contact">contact us</a>.</p>
-  <div class="topic"><h2>Getting started</h2><div class="qs"><details><summary>Can I use Morya today?</summary><p>Not yet. It starts as a free pilot with one clinic in one country. Leave your email on the home page to hear when it opens, once sign-ups are live.</p></details><details><summary>What will I need to sign up?</summary><p>A passkey or a password. Doctors, staff and pharmacists also use a second sign-in step.</p></details><details><summary>Can I add old paper reports?</summary><p>Yes. Upload a photo or file. The original is always kept unchanged, and any value read from an image is marked so you can check it.</p></details></div></div><div class="topic"><h2>Sharing and privacy</h2><div class="qs"><details><summary>Who can see my records?</summary><p>Only people you choose, for the records and time you choose. Connecting with a doctor doesn’t open anything.</p></details><details><summary>How do I stop sharing?</summary><p>Withdraw access at any time. It also ends by itself, after 7 days unless you pick another period.</p></details><details><summary>Can I see who opened my records?</summary><p>Yes. Every view, share and signature is in your access history, and nobody can edit that history.</p></details><details><summary>Can Morya’s support team read my records?</summary><p>Not by default. If a problem needs it, you can grant access for up to one hour, and it’s logged.</p></details></div></div><div class="topic"><h2>Medicines and alarms</h2><div class="qs"><details><summary>Will alarms ring without internet?</summary><p>Yes. They’re stored on your phone. If you don’t respond, they repeat after 10 and 20 minutes.</p></details><details><summary>What if I miss a dose?</summary><p>Morya shows your doctor’s instruction if there is one. If not, ask your pharmacist or doctor. Never take a double dose to catch up unless they tell you to.</p></details><details><summary>How does the pharmacy code work?</summary><p>Show the code at the pharmacy. It opens one prescription, works once and expires after 10 minutes.</p></details></div></div><div class="topic"><h2>Emergency alert</h2><div class="qs"><details><summary>Does it call an ambulance?</summary><p>No. It shows your local emergency number first, then alerts up to five contacts you chose. In an emergency, call that number.</p></details><details><summary>What if I press it by mistake?</summary><p>You have to hold it for three seconds, then you have 10 seconds to cancel before anyone is alerted.</p></details><details><summary>How long is my location kept?</summary><p>It’s shared only during the alert, and deleted after 30 days.</p></details></div></div><div class="topic"><h2>Plans and payment</h2><div class="qs"><details><summary>What is free?</summary><p>Your timeline, medicine alarms, allergy warnings, emergency alert, sharing controls and record export. Safety features aren’t paid extras.</p></details><details><summary>How do I cancel?</summary><p>In the app, in three taps or fewer. You move to Free when the paid period ends, and no records are deleted.</p></details><details><summary>Can I get a refund?</summary><p>The plan is a full refund within 30 days of your first payment. Paid plans start after the pilot.</p></details></div></div>
+  <div class="topic"><h2>Getting started</h2><div class="qs"><details><summary>Can I use Morya today?</summary><p>Not yet. It starts as a free pilot with one clinic in one country. Leave your email on the <a href="/join">Join page</a> to hear when it opens, once sign-ups are live.</p></details><details><summary>What will I need to sign up?</summary><p>A passkey or a password. Doctors, staff and pharmacists also use a second sign-in step.</p></details><details><summary>Can I add old paper reports?</summary><p>Yes. Upload a photo or file. The original is always kept unchanged, and any value read from an image is marked so you can check it.</p></details></div></div><div class="topic"><h2>Sharing and privacy</h2><div class="qs"><details><summary>Who can see my records?</summary><p>Only people you choose, for the records and time you choose. Connecting with a doctor doesn’t open anything.</p></details><details><summary>Does the AI give medical advice?</summary><p>No. It explains what’s already in your records and links each point to its source. It never diagnoses, suggests treatment or writes a prescription.</p></details><details><summary>How do I stop sharing?</summary><p>Withdraw access at any time. It also ends by itself, after 7 days unless you pick another period.</p></details><details><summary>Can I see who opened my records?</summary><p>Yes. Every view, share and signature is in your access history, and nobody can edit that history.</p></details><details><summary>Can Morya’s support team read my records?</summary><p>Not by default. If a problem needs it, you can grant access for up to one hour, and it’s logged.</p></details></div></div><div class="topic"><h2>Medicines and alarms</h2><div class="qs"><details><summary>Will alarms ring without internet?</summary><p>Yes. They’re stored on your phone. If you don’t respond, they repeat after 10 and 20 minutes.</p></details><details><summary>What if I miss a dose?</summary><p>Morya shows your doctor’s instruction if there is one. If not, ask your pharmacist or doctor. Never take a double dose to catch up unless they tell you to.</p></details><details><summary>Will my prescription work in another country?</summary><p>Not always. A prescription signed in one country may not be valid in another, and Morya will tell you when that’s the case.</p></details><details><summary>How does the pharmacy code work?</summary><p>Show the code at the pharmacy. It opens one prescription, works once and expires after 10 minutes.</p></details></div></div><div class="topic"><h2>Emergency alert</h2><div class="qs"><details><summary>Does it call an ambulance?</summary><p>No. It shows your local emergency number first, then alerts up to five contacts you chose. In an emergency, call that number.</p></details><details><summary>What if I press it by mistake?</summary><p>You have to hold it for three seconds, then you have 10 seconds to cancel before anyone is alerted.</p></details><details><summary>How long is my location kept?</summary><p>It’s shared only during the alert, and deleted after 30 days.</p></details></div></div><div class="topic"><h2>Plans and payment</h2><div class="qs"><details><summary>What is free?</summary><p>Your timeline, medicine alarms, allergy warnings, emergency alert, sharing controls and record export. Safety features aren’t paid extras.</p></details><details><summary>Can I look after my parents or children?</summary><p>Yes, with Premium. It includes up to six separate health profiles. Adults must agree, and children’s access follows the law in each country.</p></details><details><summary>How do I cancel?</summary><p>In the app, in three taps or fewer. You move to Free when the paid period ends, and no records are deleted.</p></details><details><summary>Can I get a refund?</summary><p>The plan is a full refund within 30 days of your first payment. Paid plans start after the pilot.</p></details></div></div>
 </section>
 </main>
 
-<footer class="end" id="join">
+<footer class="end">
   <div class="bloom b1" aria-hidden="true"></div><div class="bloom b2" aria-hidden="true"></div>
   <div class="end-card">
     <h2>Your records.<br>Your yes.</h2>
     <p class="hand">Be there when the pilot opens</p>
-    <!-- Set data-endpoint to your form service URL to start collecting sign-ups. -->
-    <form data-endpoint="" data-closed="Sign-ups aren’t open yet. Your email was not saved." data-ok="Thank you. You’re on the list." novalidate>
-      <label class="sr" for="email">Email address</label>
-      <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-      <fieldset><legend class="sr">I am a</legend>
-        <label><input type="radio" name="role" value="person" checked><span>Person</span></label>
-        <label><input type="radio" name="role" value="doctor"><span>Doctor</span></label>
-        <label><input type="radio" name="role" value="pharmacy"><span>Pharmacy</span></label>
-      </fieldset>
-      <button class="btn" type="submit"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></button>
-      <p class="msg" role="status"></p>
-    </form>
+    <a class="btn" href="/join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
   </div>
   <div class="end-foot">
     <nav class="sitemap" aria-label="Footer">
-      <div><h3>Product</h3><a href="/#visit">How it works</a><a href="/#daily">Every day</a><a href="/#emergency">Emergency alert</a><a href="/#pricing">Pricing</a><a href="/#roadmap">Roadmap</a></div>
+      <div><h3>Product</h3><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/emergency">Emergency alert</a><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap</a></div>
       <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
-      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a><a href="/join">Join the pilot</a></div>
       <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
     </nav>
     <div class="small-print">

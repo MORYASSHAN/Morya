@@ -62,6 +62,16 @@ const maps = {
          q3,m q2,k l1,c l0,c . d,l  s,l,heart q1,c l1,k l0,k . c,m`,
   contact: `s,k l0,m,l l1,m,l t,c c,g,mark .  q0,c q1,m s,g l0,k l1,k d,c
             a,c l1,m,l l0,m,l . s,m q2,g  q3,k q2,g . l1,k l0,k s,l`,
+  how: `s,k,mark l0,m l1,m c,c q0,g q1,g  t,m s,l l0,k l1,k d,c .
+        c,l l1,m l0,m t,k s,c,pill q2,m  . a,g l1,k l0,k s,m,cross q3,c`,
+  features: `s,m,bell q0,c q1,k l0,g l1,g t,m  c,l,bowl s,k l0,c l1,c a,g .
+             t,k q3,m q2,c l1,g l0,g c,k,heart  s,g . l1,c l0,c d,m s,l,pill`,
+  pricing: `c,m q0,g q1,l s,k t,c c,g  l0,m l1,m s,c a,k c,l q0,m
+            a,c q3,k q2,m d,g s,m l0,c  l1,m l0,m t,g c,c s,k q3,g`,
+  roadmap: `t,g s,m c,c l0,k l1,k .  q0,m q1,c s,l t,k c,g l0,m
+            s,l t,c . l1,k l0,k a,m  q3,g q2,k d,c s,m . l1,m`,
+  join: `l0,c l1,c s,m,mark q0,k q1,g t,l  c,m l0,g l1,g s,c,heart a,k .
+         l1,c l0,c t,g q3,m q2,c s,k  d,l l1,g l0,g c,m . s,g`,
   legal: `s,g c,m q0,k q1,c . l0,g  l1,g s,c,cross t,k c,l s,m .
           t,m s,l q3,g q2,m c,c l1,g  l0,g . s,k d,c a,g q1,m`
 };
@@ -190,6 +200,10 @@ $$('form[data-endpoint]').forEach(form => form.addEventListener('submit', async 
     msg.textContent = 'That didn’t send. Check your connection and try again.';
   }
 }));
+
+/* /join?role=doctor arrives with Doctor already chosen */
+const role = $(`.end [name=role][value="${CSS.escape(new URLSearchParams(location.search).get('role') || '')}"]`);
+if (role) role.checked = true;
 
 /* ---------- Help search ---------- */
 const search = $('#helpSearch');
