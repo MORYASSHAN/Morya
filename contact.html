@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Morya</title>
+<meta name="description" content="Send a question or ask about joining the Morya pilot.">
+<meta name="theme-color" content="#eef0ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morya">
+<meta property="og:title" content="Contact Morya">
+<meta property="og:description" content="Send a question or ask about joining the Morya pilot.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23ffb627'/%3E%3Cpath d='M8 30V17a6 6 0 0 1 12 0v13M20 17a6 6 0 0 1 12 0v13' fill='none' stroke='%23101512' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"></div><script src="wipe.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><path d="M8 31V17a6 6 0 0 1 12 0v14M20 17a6 6 0 0 1 12 0v14" fill="none" stroke="currentColor" stroke-width="5.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Morya home"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main" id="menu">
+    <a href="/#visit">How it works</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/doctors">For doctors</a>
+    <a href="/about">About</a>
+    <a href="/help">Help</a>
+  </nav>
+  <a class="btn" href="/#join"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Join the pilot</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="hero-copy wrap"><h1 class="split">Talk to us</h1><p class="lead">Questions, ideas or interest in the pilot. Please don’t include medical details in this form.</p></div>
+  <div class="mosaic" data-map="contact" aria-hidden="true"></div>
+</section>
+
+<section class="sect wrap last"><div class="split-row">
+  <div class="panel" style="--c:#fff">
+    <!-- Set data-endpoint to your form service URL to start receiving messages. -->
+    <form class="contact" data-endpoint="" data-closed="This form isn’t open yet. Your message was not sent." data-ok="Thank you. Your message was sent." novalidate>
+      <fieldset><legend class="sr">I am a</legend>
+        <label><input type="radio" name="role" value="person" checked><span>Person</span></label>
+        <label><input type="radio" name="role" value="doctor"><span>Doctor</span></label>
+        <label><input type="radio" name="role" value="pharmacy"><span>Pharmacy</span></label>
+        <label><input type="radio" name="role" value="other"><span>Something else</span></label></fieldset>
+      <label for="cName">Name</label><input id="cName" name="name" type="text" autocomplete="name" required>
+      <label for="cEmail">Email</label><input id="cEmail" name="email" type="email" autocomplete="email" required>
+      <label for="cMsg">Message</label><textarea id="cMsg" name="message" required></textarea>
+      <button class="btn" type="submit"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Send message</span></button>
+      <p class="msg" role="status"></p>
+    </form>
+  </div>
+  <div style="display:grid;gap:14px">
+    <div class="panel rise" style="--c:var(--coral)"><h2>Need help now?</h2><p>We can’t respond to emergencies or give medical advice. In an emergency, call your local number.</p></div>
+    <div class="panel rise" style="--n:1;--c:var(--leaf)"><h2>Quick answers</h2><p>Sharing, alarms, plans and refunds are covered in Help.</p><a class="btn" href="/help"><i><svg aria-hidden="true"><use href="#arrow"/></svg></i><span>Open help</span></a></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="end">
+  <div class="end-foot">
+    <nav class="sitemap" aria-label="Footer">
+      <div><h3>Product</h3><a href="/#visit">How it works</a><a href="/#daily">Every day</a><a href="/#emergency">Emergency alert</a><a href="/#pricing">Pricing</a><a href="/#roadmap">Roadmap</a></div>
+      <div><h3>Professionals</h3><a href="/doctors">For doctors</a><a href="/doctors#check">Registration check</a><a href="/doctors#pharmacies">For pharmacies</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="/help">Help</a><a href="/contact">Contact</a></div>
+      <div><h3>Legal</h3><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </nav>
+    <div class="small-print">
+      <p>Morya is not an emergency service and doesn’t replace a doctor. In an emergency, call your local number.</p>
+      <p>© 2026 Morya</p>
+    </div>
+  </div>
+  <p class="giant" id="giant" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>Y</span><span>A</span></p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

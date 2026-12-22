@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morya: private health records, shared on your terms</title>
+<meta name="description" content="Morya keeps your health records in one place and connects you privately with verified doctors. Nothing opens until you say yes.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23102a52'/%3E%3Cpath d='M8 30V17a6 6 0 0 1 12 0v13M20 17a6 6 0 0 1 12 0v13' fill='none' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+  document.documentElement.classList.add('js');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 40"><path d="M8 31V17a6 6 0 0 1 12 0v14M20 17a6 6 0 0 1 12 0v14" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+</svg>
+
+<!-- Opening curtain -->
+<div class="curtain" aria-hidden="true"><i></i><i></i><i><svg><use href="#mark"/></svg></i></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Morya, back to top"><svg aria-hidden="true"><use href="#mark"/></svg>Morya</a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#pricing">Pricing</a></nav>
+  <a class="btn small" href="#join">Join the pilot</a>
+</header>
+
+<main id="main">
+
+<!-- 1. Hero -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <h1 class="split now">Your health records. Closed until you say yes.</h1>
+    <p>Morya keeps your history in one place and connects you with verified doctors.</p>
+    <a class="btn" href="#join">Join the pilot</a>
+  </div>
+
+  <div class="sheet" id="sheet">
+    <div class="sheet-h"><strong>Asha’s records</strong><span>Example</span></div>
+    <ul>
+      <li class="shared"><small>Blood test, 3 Dec</small><p><span>Haemoglobin 11.2 g/dL <b class="flag">Low</b></span></p></li>
+      <li class="shared"><small>Clinic note, 12 Mar</small><p><span>Allergy: penicillin, rash</span></p></li>
+      <li><small>Prescription</small><p><span></span></p></li>
+      <li><small>Chest X-ray</small><p><span></span></p></li>
+      <li><small>Vaccinations</small><p><span></span></p></li>
+    </ul>
+    <button class="consent" id="consent" role="switch" aria-checked="false">
+      <span><strong>Share 2 records with Dr. Rao</strong><small id="consentMsg">Closed to everyone</small></span><i></i>
+    </button>
+  </div>
+</section>
+
+<!-- 2. One pinned scene, three steps -->
+<section class="scene" id="how" aria-label="How it works">
+  <div class="pin">
+    <div class="world" id="world">
+      <svg class="thread" id="thread" aria-hidden="true"><path class="ghost"/><path class="ink"/><circle r="8"/></svg>
+
+      <article class="stop">
+        <div class="say"><h2>Connect</h2><p>Find a verified doctor and send a request. Connecting opens nothing.</p></div>
+        <div class="panel p-connect" aria-hidden="true">
+          <div class="pair"><b>A</b><i></i><b class="dr">DR</b></div>
+          <p class="line"><strong>Dr. Rao</strong><em class="ok">Registration verified</em></p>
+          <p class="line"><strong>Records open</strong><span>0</span></p>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="say"><h2>Share</h2><p>Pick the record, the person and the time. Take it back whenever you like.</p></div>
+        <div class="panel p-share" aria-hidden="true">
+          <p class="line"><strong>Blood test</strong><i class="sw on"></i></p>
+          <p class="line"><strong>Clinic note</strong><i class="sw on"></i></p>
+          <p class="line"><strong>Vaccinations</strong><i class="sw"></i></p>
+          <div class="time"><span>Access ends in 7 days</span><i></i></div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="say"><h2>Get care</h2><p>Your doctor reads an AI summary, checks the originals and signs. You collect with a code.</p></div>
+        <div class="panel p-care" aria-hidden="true">
+          <p class="line"><strong>Prescription</strong><em class="ok">Signed</em></p>
+          <div class="rx"><div><i></i><i></i><i></i>
+            <svg viewBox="0 0 220 60"><path pathLength="1" d="M6 44C22 8 34 6 32 28s-14 24-8 8 24-26 26-10-6 16 4 10 10-18 18-12-2 16 8 12 14-26 22-24-10 28 2 26 16-14 26-12 14 8 30 2 34-10 54-8"/></svg></div>
+            <div class="qr" id="qr"></div></div>
+          <p class="line"><strong>Pharmacy sees</strong><span>This prescription only</span></p>
+        </div>
+      </article>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  </div>
+</section>
+
+<!-- Promises strip -->
+<section class="strip" aria-label="Our promises">
+  <div class="strip-in" id="strip"><ul><li>No public feed</li><li>No adverts</li><li>No data for sale</li><li>AI never diagnoses</li><li>Every view is logged</li></ul></div>
+</section>
+
+<!-- 3. Pricing -->
+<section class="pricing" id="pricing">
+  <div class="price-h">
+    <h2 class="split">Free to start. Simple to upgrade.</h2>
+    <div class="seg" id="seg" role="group" aria-label="Who the plan is for"><i></i><button data-aud="people" aria-pressed="true">People</button><button data-aud="doctors" aria-pressed="false">Doctors</button></div>
+  </div>
+  <div class="plans" id="plans"></div>
+  <p class="fine">US dollars, plus local tax. Paid plans start after the free pilot, and prices may change before then.</p>
+</section>
+
+</main>
+
+<!-- 4. Close -->
+<footer class="end" id="join">
+  <div class="curve" id="curve" aria-hidden="true"></div>
+  <h2 class="split">Be first when the pilot opens.</h2>
+  <!-- Set data-endpoint to your form service URL to start collecting sign-ups. -->
+  <form id="form" data-endpoint="" novalidate>
+    <label for="email">Email address</label>
+    <div><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="btn light" type="submit">Join the pilot</button></div>
+    <p id="msg" role="status"></p>
+  </form>
+  <div class="foot">
+    <p>Morya is not an emergency service and doesn’t replace a doctor.</p>
+    <p>© 2026 Morya</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
